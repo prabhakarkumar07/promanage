@@ -1,0 +1,11 @@
+// Barrel re-export for backward compatibility
+// Prefer importing from individual files or from '@/api/index.js'
+export * from './projectApi'
+export * from './issueApi'
+export * from './attachmentApi'
+export * from './commentApi'
+export * from './watcherApi'
+export * from './sprintApi'
+export * from './userApi'
+export * from './notificationApi'
+export * from './adminApi'
